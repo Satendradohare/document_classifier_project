@@ -1,0 +1,26 @@
+# Document Type Classifier — Python Dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── Core ──────────────────────────────────────────────────────────────────
+torch>=2.1.0                  # Deep learning framework
+torchvision>=0.16.0           # Image utilities (optional, not directly imported)
+transformers>=4.38.0          # HuggingFace: ViT model + processor
+Pillow>=10.0.0                # Image loading (TIFF, PNG, JPEG …)
+numpy>=1.24.0
+
+# ── Metrics & Evaluation ──────────────────────────────────────────────────
+scikit-learn>=1.3.0           # accuracy, F1, ROC, classification_report
+
+# ── Visualisation ─────────────────────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────
+tqdm>=4.65.0                  # Progress bars
+accelerate>=0.27.0            # Optional: HuggingFace Accelerate for multi-GPU
+
+# ── Dataset download helper (optional) ───────────────────────────────────
+# The RVL-CDIP dataset can be downloaded from:
+#   https://huggingface.co/datasets/aharley/rvl_cdip
+# or via the datasets library:
+datasets>=2.16.0
